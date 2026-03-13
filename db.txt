@@ -1,0 +1,16 @@
+CREATE DATABASE pern_db;
+
+CREATE TABLE products(
+	id INT GENERATE ALWAYS AS IDENTITY PRIMARY KEY,
+	name VARCHAR(255),
+	image VARCHAR(255),
+	description TEXT,
+	created_at TIMESTAMP,
+	updated_at TIMESTAMP
+);
+
+CREATE TABLE sessions(
+	id INT GENERATE ALWAYS AS IDENTITY PRIMARY KEY,
+	token VARCHAR(255),
+	expires_at INT
+);
